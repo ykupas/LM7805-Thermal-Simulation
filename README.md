@@ -16,3 +16,16 @@ Circuit characteristics and thermal assumptions are presented below.
 ![pcb-7805-heatsink](Img/pcb-7805-heatsink.png)
 
 ## Thermal Characteristics
+
+Simulation made using [KiTherm](https://github.com/samerps/KiTherm) v0.3.0. Considering 12V input, 5V output, output current of 100mA (0.7W dissipation for LM7805).
+
+### Tab Up
+
+Real PCB.
+![PCB](Img/LM7805-100mA.jpg)
+
+Real thermal measurements
+![Thermal](Img/LM7805-100mA-Thermal.jpg)
+
+KiTherm results.
+![Simulation](Img/LM7805-100mA-Simulation.png)
