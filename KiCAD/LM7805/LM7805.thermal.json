@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "board": "LM7805.kicad_pcb",
+  "output_dir": "thermal_sim",
+  "case": "baseline",
+  "materials": {
+    "copper_k": 398,
+    "dielectric_k": {
+      "dielectric 1": 0.3
+    },
+    "via_plating": 0.025,
+    "via_fill_k": 6,
+    "pth_fill_k": 58,
+    "finish": "hasl",
+    "mask_k": 0.25
+  },
+  "geometry": {
+    "copper_source": "kicad",
+    "nets": {
+      "mode": "all"
+    },
+    "include_tracks": true,
+    "include_zones": true,
+    "include_vias": true,
+    "custom_pads": true,
+    "region": null,
+    "solder_mask": "none",
+    "layer_thickness": {}
+  },
+  "body_outline": "fab",
+  "sources": [
+    {
+      "ref": "IC1",
+      "power": 0.7,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 10.25,
+        "h": 4.455,
+        "cx": 2.54,
+        "cy": -0.9325,
+        "t": 18.775,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 50
+      },
+      "body_model": {
+        "enabled": true,
+        "file": "",
+        "split": {
+          "1": [
+            "262525"
+          ]
+        },
+        "solids": [
+          {
+            "id": "s1",
+            "name": "TO-220-3_Vertical",
+            "rgb": [
+              210,
+              209,
+              199
+            ],
+            "volume_mm3": 84.2114,
+            "role": "conductor",
+            "material": "Copper alloy leadframe (C194)",
+            "k": 260,
+            "power": 0
+          },
+          {
+            "id": "s1c262525",
+            "name": "TO-220-3_Vertical: black parts (1)",
+            "rgb": [
+              38,
+              37,
+              37
+            ],
+            "volume_mm3": 402.5502,
+            "role": "source",
+            "material": "Copper alloy leadframe (C194)",
+            "k": 260,
+            "power": 0.7
+          }
+        ],
+        "key": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\3dmodels\\Package_TO_SOT_THT.3dshapes\\TO-220-3_Vertical.step|1790506636000000000|85145",
+        "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step"
+      }
+    }
+  ],
+  "boundaries": [
+    {
+      "name": "Natural convection + radiation",
+      "type": "convection",
+      "h_mode": "natural",
+      "h": 10,
+      "emissivity": 0.6,
+      "surfaces": [
+        "top_cu",
+        "top_bare",
+        "bottom_cu",
+        "bottom_bare",
+        "edges",
+        "sources_top",
+        "sources_sides"
+      ]
+    }
+  ],
+  "ambient_C": 25,
+  "solver": {
+    "linear_tolerance": "auto",
+    "study": {
+      "type": "general"
+    },
+    "sparta_backend": "gpu"
+  },
+  "mesh": {
+    "fine": 0.45,
+    "copper": 0.5,
+    "max": 1.7,
+    "copper_far": 0.53,
+    "grade_mm": [
+      3,
+      15
+    ],
+    "per_part": true,
+    "source": 0.45
+  }
+}
