@@ -22,10 +22,13 @@ Simulation made using [KiTherm](https://github.com/samerps/KiTherm) v0.3.0. Cons
 ### Tab Up
 
 Real PCB.
+
 ![PCB](Img/LM7805-100mA.jpg)
 
 Real thermal measurements
+
 ![Thermal](Img/LM7805-100mA-Thermal.jpg)
 
 KiTherm results.
+
 ![Simulation](Img/LM7805-100mA-Simulation.png)
