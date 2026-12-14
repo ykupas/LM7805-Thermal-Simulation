@@ -111,7 +111,17 @@
   "solver": {
     "linear_tolerance": "auto",
     "study": {
-      "type": "general"
+      "type": "sweep",
+      "sweep": {
+        "param": "power:IC1",
+        "values": [
+          0.35,
+          0.525,
+          0.7,
+          1.05,
+          1.4
+        ]
+      }
     },
     "sparta_backend": "gpu"
   },
@@ -126,5 +136,12 @@
     ],
     "per_part": true,
     "source": 0.45
+  },
+  "airflow": {
+    "enabled": false,
+    "inlet": "+x",
+    "method": "quick",
+    "speed_m_s": 2,
+    "cfm": null
   }
 }
