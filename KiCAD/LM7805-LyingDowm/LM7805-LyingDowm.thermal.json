@@ -107,7 +107,7 @@
       ]
     }
   ],
-  "ambient_C": 23,
+  "ambient_C": 25,
   "solver": {
     "linear_tolerance": "auto",
     "study": {
@@ -128,8 +128,8 @@
   "view_range": {
     "baseline": {
       "auto": false,
-      "lo": 25.7,
-      "hi": 45.6
+      "lo": 25,
+      "hi": 47.5
     }
   }
 }
